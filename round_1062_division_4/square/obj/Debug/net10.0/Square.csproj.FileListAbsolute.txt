@@ -1,0 +1,14 @@
+D:\coding\projects\Square\obj\Debug\net10.0\Square.GeneratedMSBuildEditorConfig.editorconfig
+D:\coding\projects\Square\obj\Debug\net10.0\Square.AssemblyInfoInputs.cache
+D:\coding\projects\Square\obj\Debug\net10.0\Square.AssemblyInfo.cs
+D:\coding\projects\Square\obj\Debug\net10.0\Square.csproj.CoreCompileInputs.cache
+D:\coding\projects\Square\bin\Debug\net10.0\Square.exe
+D:\coding\projects\Square\bin\Debug\net10.0\Square.deps.json
+D:\coding\projects\Square\bin\Debug\net10.0\Square.runtimeconfig.json
+D:\coding\projects\Square\bin\Debug\net10.0\Square.dll
+D:\coding\projects\Square\bin\Debug\net10.0\Square.pdb
+D:\coding\projects\Square\obj\Debug\net10.0\Square.dll
+D:\coding\projects\Square\obj\Debug\net10.0\refint\Square.dll
+D:\coding\projects\Square\obj\Debug\net10.0\Square.pdb
+D:\coding\projects\Square\obj\Debug\net10.0\Square.genruntimeconfig.cache
+D:\coding\projects\Square\obj\Debug\net10.0\ref\Square.dll
